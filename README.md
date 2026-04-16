@@ -1,1 +1,3 @@
 # Comerciantes-de-letras
+Abeledo, Valerio
+Librero y editor. Nació en Pontevedra, Galicia (España). el 29 de julio de 1875. Siendo joven llegó a Buenos Aires. En 1893 y después de intentar sin éxito varios quehaceres, logró incorporarse en 1896 como bedel al personal de la Facultad de Derecho y Ciencias Sociales de Buenos Aires. En 1901, abandonó su empleo para establecerse con un negocio de librería que denominó “Librería Jurídica”. ubicada en la calle Moreno 490 en las proximidades de la Facultad, con su lema favorito: “Especializarse es una garantía”. Su amor al libro y su dedicación especial a las distintas ramas del Derecho, lo llevaron al poco tiempo a ser un verdadero cultor de la materia. 
